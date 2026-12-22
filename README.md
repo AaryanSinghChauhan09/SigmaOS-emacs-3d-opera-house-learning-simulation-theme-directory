@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-opera-house-learning-simulation-theme-directory
 
-- **Description:** Emacs 3D opera house learning simulation theme directory — SigmaOS component
+- **Description:** Emacs 3D opera house learning simulation theme directory — asset-registry scaffold; theme content implementation pending
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~340 non-empty LOC
 - **Tests:** `tests/` present
