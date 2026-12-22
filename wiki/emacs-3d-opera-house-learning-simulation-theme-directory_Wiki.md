@@ -4,7 +4,7 @@ Emacs 3D opera house learning simulation theme directory — SigmaOS component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emacs-3d-opera-house-learning-simulation-theme-directory`
 - **Maturity:** Implemented
 - **Language:** rust
 
